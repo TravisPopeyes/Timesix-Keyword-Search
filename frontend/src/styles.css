@@ -1,0 +1,5 @@
+.container { max-width:900px; margin: 2rem auto; font-family: system-ui, -apple-system, 'Segoe UI', Roboto; }
+.searchbar { display:flex; gap:8px; margin-bottom: 16px; }
+.searchbar input { flex:1; padding:8px; font-size:16px; }
+.results { list-style:none; padding:0; }
+.results li { display:flex; gap:12px; padding:12px 0; border-bottom:1px solid #eee; }
